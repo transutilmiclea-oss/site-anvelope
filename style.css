@@ -1,0 +1,101 @@
+body {
+    background-color: #0f1015;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.bg-darker {
+    background-color: #090a0d;
+}
+
+/* Accentul Portocaliu */
+.text-orange {
+    color: #ff3e00 !important;
+}
+
+/* Modificare culori text: Gri deschis / Platină pentru lizibilitate maximă */
+.text-light-gray {
+    color: #d8dce6 !important; /* Mult mai deschis și mai vizibil */
+}
+
+/* Suprascriem textul secundar (text-muted) să fie argintiu luminos */
+.text-muted {
+    color: #b8c0cc !important; /* Vizibilitate clară pe fundal închis */
+}
+
+/* Meniu de Navigare */
+.motorsport-nav {
+    background-color: rgba(15, 16, 21, 0.95);
+    border-bottom: 2px solid #ff3e00;
+    backdrop-filter: blur(10px);
+}
+
+.fw-black {
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* Secțiunea Principală (Hero) */
+.hero-section {
+    padding-top: 140px;
+    padding-bottom: 70px;
+    background: radial-gradient(circle at 50% 30%, #20222e 0%, #0f1015 80%);
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+.badge-racing {
+    background-color: rgba(255, 62, 0, 0.2);
+    color: #ff5722;
+    border: 1px solid #ff3e00;
+    font-weight: 700;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+/* Butoane */
+.btn-racing {
+    background: linear-gradient(135deg, #ff5722 0%, #d82c00 100%);
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-racing:hover {
+    background: linear-gradient(135deg, #ff6c3e 0%, #ff3e00 100%);
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 62, 0, 0.5);
+}
+
+/* Carduri Produse & Servicii */
+.card-racing {
+    background-color: #171922;
+    border: 1px solid #32364a; /* Contur mai vizibil */
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.card-racing:hover {
+    border-color: #ff3e00;
+    transform: translateY(-4px);
+}
+
+.card-icon {
+    font-size: 2.2rem;
+}
+
+/* Subsol (Footer) */
+.footer-racing {
+    background-color: #050608;
+}
