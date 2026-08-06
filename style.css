@@ -17,14 +17,23 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #ff3e00 !important;
 }
 
-/* Modificare culori text: Gri deschis / Platină pentru lizibilitate maximă */
-.text-light-gray {
-    color: #d8dce6 !important; /* Mult mai deschis și mai vizibil */
+/* Efect Text Oglindă Reală (Aspect de sticlă argintie / oglindă lustruită) */
+.text-mirror {
+    background: linear-gradient(to bottom, #ffffff 0%, #cfd8dc 40%, #78909c 50%, #eceff1 50.5%, #455a64 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9));
 }
 
-/* Suprascriem textul secundar (text-muted) să fie argintiu luminos */
+/* Modificare culori text: Gri deschis / Platină pentru lizibilitate maximă */
+.text-light-gray {
+    color: #d8dce6 !important;
+}
+
 .text-muted {
-    color: #b8c0cc !important; /* Vizibilitate clară pe fundal închis */
+    color: #b8c0cc !important;
 }
 
 /* Meniu de Navigare */
@@ -81,7 +90,7 @@ h1, h2, h3, h4, h5, .navbar-brand {
 /* Carduri Produse & Servicii */
 .card-racing {
     background-color: #171922;
-    border: 1px solid #32364a; /* Contur mai vizibil */
+    border: 1px solid #32364a;
     border-radius: 8px;
     transition: all 0.3s ease;
 }
