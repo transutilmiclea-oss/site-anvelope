@@ -16,7 +16,7 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #ff3e00 !important;
 }
 
-/* INEL DE CAUCIUC (ANVELOPĂ) CARE SE ROSTOGOLEȘTE FOARTE LENT PESTE TEXT */
+/* INEL DE CAUCIUC CURAT (ANVELOPĂ) CARE SE ROSTOGOLEȘTE LENT PESTE TEXT */
 @keyframes rollRoundWheel {
     0% {
         background-position: -220px 50%, 0 0;
