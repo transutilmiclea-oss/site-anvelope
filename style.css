@@ -16,23 +16,33 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #ff3e00 !important;
 }
 
-/* EFECT CROM / OGLINDĂ CURAT, LUCIOS PENTRU TITLU */
+/* INEL DE CAUCIUC (ANVELOPĂ) CARE SE ROSTOGOLEȘTE FOARTE LENT PESTE TEXT */
+@keyframes rollRoundWheel {
+    0% {
+        background-position: -220px 50%, 0 0;
+    }
+    50% {
+        background-position: calc(100% + 220px) 50%, 0 0;
+    }
+    100% {
+        background-position: -220px 50%, 0 0;
+    }
+}
+
 .text-mirror {
-    background: linear-gradient(
-        to bottom,
-        #ffffff 0%,
-        #f1f5f9 30%,
-        #cbd5e1 48%,
-        #334155 50%,
-        #ffffff 52%,
-        #94a3b8 80%,
-        #f8fafc 100%
-    );
+    background: 
+        /* Stratul 1: Inel de anvelopă închis la culoare, cu gol la mijloc */
+        radial-gradient(circle 105px at center, transparent 0%, transparent 32%, rgba(2, 4, 7, 0.99) 42%, rgba(12, 17, 26, 0.94) 75%, transparent 97%),
+        /* Stratul 2: Textul argintiu de bază care rămâne permanent vizibil pe tot rândul */
+        linear-gradient(180deg, #ffffff 0%, #cbd5e1 50%, #64748b 100%);
+    background-size: 210px 100%, 100% 100%;
+    background-repeat: no-repeat, no-repeat;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
-    color: transparent;
-    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.9));
+    color: #cbd5e1;
+    animation: rollRoundWheel 19s ease-in-out infinite;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.95));
 }
 
 .text-light-gray {
