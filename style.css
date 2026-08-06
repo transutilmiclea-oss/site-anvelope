@@ -16,13 +16,24 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #ff3e00 !important;
 }
 
+/* EFECT OGLINDĂ / MERCUR LICHID DE ÎALTĂ DEFINIȚIE */
 .text-mirror {
-    background: linear-gradient(to bottom, #ffffff 0%, #cfd8dc 40%, #78909c 50%, #eceff1 50.5%, #455a64 100%);
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #e2e8f0 25%,
+        #64748b 45%,
+        #0f172a 49%,
+        #000000 50%,
+        #334155 51%,
+        #94a3b8 75%,
+        #f8fafc 100%
+    );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
-    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9));
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.95));
 }
 
 .text-light-gray {
