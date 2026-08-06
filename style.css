@@ -16,24 +16,23 @@ h1, h2, h3, h4, h5, .navbar-brand {
     color: #ff3e00 !important;
 }
 
-/* EFECT OGLINDĂ / MERCUR LICHID DE ÎALTĂ DEFINIȚIE */
+/* EFECT CROM / OGLINDĂ CURAT, LUCIOS PENTRU TITLU */
 .text-mirror {
     background: linear-gradient(
         to bottom,
         #ffffff 0%,
-        #e2e8f0 25%,
-        #64748b 45%,
-        #0f172a 49%,
-        #000000 50%,
-        #334155 51%,
-        #94a3b8 75%,
+        #f1f5f9 30%,
+        #cbd5e1 48%,
+        #334155 50%,
+        #ffffff 52%,
+        #94a3b8 80%,
         #f8fafc 100%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
     color: transparent;
-    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.95));
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.9));
 }
 
 .text-light-gray {
@@ -67,13 +66,16 @@ h1, h2, h3, h4, h5, .navbar-brand {
     line-height: 1.15;
 }
 
+/* BADGE METALLIC PORTOCALIU LUCIOS */
 .badge-racing {
-    background-color: rgba(255, 62, 0, 0.2);
-    color: #ff5722;
-    border: 1px solid #ff3e00;
+    background: linear-gradient(135deg, #ff7a3d 0%, #ff3e00 50%, #b32a00 100%);
+    color: #ffffff;
+    border: 1px solid #ff9e7d;
     font-weight: 700;
     padding: 8px 16px;
-    border-radius: 4px;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 12px rgba(255, 62, 0, 0.45);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
 }
 
 .btn-racing {
